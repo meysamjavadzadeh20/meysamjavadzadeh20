@@ -1,99 +1,118 @@
-<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+# Hi, I'm Meysam Javadzadeh 👋
 
-<!-- Typing SVG Banner -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=4000&pause=1000&color=F70000&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Meysam+Javadzadeh!;Backend+Developer+%7C+PHP+%7C+Laravel;Exploring+Deep+Learning+with+Python;Always+Learning+%7C+Always+Building" alt="Typing SVG" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Backend+Developer;PHP+%7C+Laravel+%7C+MySQL;Building+Reliable+Backend+Systems](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3500\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Backend+Developer;PHP+%7C+Laravel+%7C+MySQL;Building+Reliable+Backend+Systems)" alt="Typing SVG" />
+\</p>
 
----
-
-# 💫 About Me:
-🔹 I’m currently working at a company on projects focused on **e-commerce and transportation**.  
-🔹 As a **backend developer**, I specialize in **PHP & Laravel (Eloquent ORM)** with strong **MySQL** expertise.  
-🔹 I also enjoy working with **JavaScript, jQuery, and Bootstrap** for frontend tasks.  
-🔹 These days, I’m diving into **Deep Learning with Python** for my **Master’s Thesis**.  
-🔹 Always eager to collaborate on exciting **backend projects** and innovative ideas.  
-
----
-
-## 🌐 Socials:
-<p align="left">
-  <a href="https://www.instagram.com/meysamjavadzadeh20/"><img src="https://skillicons.dev/icons?i=instagram" width="40"/></a>
-  <a href="https://www.linkedin.com/in/meysam-javadzadeh/"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
-</p>
-
----
-# 💻 Tech Stack:
-
-<table align="center">
-  <tr>
-     <td align="center" width="116">
-        <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
-      <br>PHP
-    </td>
-     <td align="center"  width="116">
-        <img src="https://skillicons.dev/icons?i=laravel" width="48" height="48" alt="Laravel" />
-      <br>Laravel
-    </td>
-     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" height="65" />
-      <br>MySQL
-    </td>
-    <td align="center" width="116"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original-wordmark.svg" /><br>Apache</td>
-    <td align="center" width="116"><a href="#macropower-tech"><img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" /></a><br>Python</td>
-    <td align="center" width="116">
-            <img src="https://skillicons.dev/icons?i=redis" width="48" height="48"/><br>Redis
-</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=jquery" width="48" height="48"/><br>jQuery</td>
-     <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br>JavaScript
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" width="116">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" height="65" />
-      <br>Docker
-    </td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48"/><br>PostgreSQL</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=html" width="48" height="48"/><br>HTML5</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48"/><br>Bootstrap</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=css" width="48" height="48"/><br>CSS3</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=git" width="48" height="48"/><br>Git</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=github" width="48" height="48"/><br>Github</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48"/><br>Linux</td>
-  </tr>
-
-  <tr>
-    <td align="center" width="116"><img src="https://techstack-generator.vercel.app/nginx-icon.svg" width="48" height="48"/><br>Nginx</td>
-    <td align="center" width="116"><img src="https://techstack-generator.vercel.app/sass-icon.svg" width="48" height="48"/><br>Sass</td>
-    <td align="center" width="116"><img src="https://skillicons.dev/icons?i=tensorflow" width="48" height="48"/><br>TensorFlow</td>
-    <td align="center" width="116">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" />
-          <br>Scikit-learn</td>
-    <td align="center" width="116">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-plain-wordmark.svg" />
-          <br>NumPy</td>
-    <td align="center" width="116">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-plain-wordmark.svg" />
-          <br>Pandas</td>
-    <td align="center" width="116">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-plain.svg" />
-          <br>Matplotlib</td>
-  </tr>
-</table>
-
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/meysam-javadzadeh/](https://www.linkedin.com/in/meysam-javadzadeh/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:meysamjavadzadeh20\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### ✍️ Random Dev Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+## 💫 About Me
+
+I'm a **Backend Developer** with **4+ years of professional experience**, focused on designing and developing reliable, maintainable backend systems.
+
+- 💻 Specialized in **PHP, Laravel, and Eloquent ORM**.
+- 🗄️ Experienced in **MySQL, MariaDB, database design, and query optimization**.
+- 🔌 Experienced in building and documenting **RESTful APIs**.
+- 🔐 Worked with authentication, authorization, OTP, SSO, and RBAC systems.
+- ⚡ Experienced in real-time communication using **WebSockets, Swoole, and Redis Pub/Sub**.
+- 🏗️ Worked on backend systems for **logistics, e-commerce, and online platforms**.
+- 🎓 Master's degree in **Software Engineering**.
+
+I'm interested in backend architecture, database engineering, system reliability, and building practical software solutions.
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=F70000&center=true&vCenter=true&width=700&lines=Thanks+for+visiting+my+profile!;Let's+connect+and+build+something+great+🚀" alt="Typing SVG" />
-</p>
+## 🛠️ Tech Stack
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,mysql,redis](https://skillicons.dev/icons?i=php,laravel,mysql,redis)" alt="Backend Technologies" />
+\</p>
+
+- PHP
+- Laravel
+- Eloquent ORM
+- RESTful API Development
+- OpenAPI Documentation
+- MySQL / MariaDB
+- Redis
+
+### Authentication & Real-time Systems
+
+- Laravel Sanctum
+- OTP Authentication
+- Single Sign-On (SSO)
+- Role-Based Access Control (RBAC)
+- WebSockets
+- Swoole
+- Redis Pub/Sub
+
+### DevOps & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,linux,apache,git,github](https://skillicons.dev/icons?i=docker,linux,apache,git,github)" alt="DevOps and Tools" />
+\</p>
+
+- Docker
+- Linux
+- Apache
+- Git & GitHub
+
+### Additional Technologies
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,jquery,bootstrap,html,css,python,java](https://skillicons.dev/icons?i=javascript,jquery,bootstrap,html,css,python,java)" alt="Additional Technologies" />
+\</p>
+
+- JavaScript, jQuery, Bootstrap
+- HTML5, CSS3
+- Python
+- Java / Android Development
+
+---
+
+## 🧩 Areas of Experience
+
+**Backend Development**
+
+- Developing maintainable backend applications with PHP and Laravel.
+- Building RESTful APIs and integrating external services.
+- Implementing authentication, authorization, and access-control mechanisms.
+- Designing database structures and managing complex application data.
+
+**System Integration**
+
+- Integrating external payment services.
+- Developing wallet and transaction-related functionality.
+- Connecting new applications with legacy systems.
+- Implementing scheduled background tasks.
+
+**Real-time Applications**
+
+- Building WebSocket-based communication systems.
+- Working with Redis Pub/Sub for real-time event distribution.
+- Implementing messaging and online-presence functionality.
+
+---
+
+## 🎯 Current Interests
+
+- Backend architecture and software design.
+- Database performance and optimization.
+- Distributed systems and real-time applications.
+- Cloud infrastructure and DevOps.
+- Artificial Intelligence and Python.
+
+---
+
+\<p align="center">   \<i>Always learning, always building.\</i> \</p>
