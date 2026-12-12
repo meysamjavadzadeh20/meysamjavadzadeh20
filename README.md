@@ -1,17 +1,9 @@
 # Hi, I'm Meysam Javadzadeh 👋
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Backend+Developer;PHP+%7C+Laravel+%7C+MySQL;Building+Reliable+Backend+Systems](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3500\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Backend+Developer;PHP+%7C+Laravel+%7C+MySQL;Building+Reliable+Backend+Systems)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Backend+Developer%3BPHP+%7C+Laravel+%7C+MySQL%3BBuilding+Reliable+Backend+Systems)
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/meysam-javadzadeh/](https://www.linkedin.com/in/meysam-javadzadeh/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:meysamjavadzadeh20\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meysam-javadzadeh/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:meysamjavadzadeh20@gmail.com)
 
 ---
 
@@ -35,9 +27,7 @@ I'm interested in backend architecture, database engineering, system reliability
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,mysql,redis](https://skillicons.dev/icons?i=php,laravel,mysql,redis)" alt="Backend Technologies" />
-\</p>
+![Backend Technologies](https://skillicons.dev/icons?i=php,laravel,mysql,redis)
 
 - PHP
 - Laravel
@@ -59,9 +49,7 @@ I'm interested in backend architecture, database engineering, system reliability
 
 ### DevOps & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,linux,apache,git,github](https://skillicons.dev/icons?i=docker,linux,apache,git,github)" alt="DevOps and Tools" />
-\</p>
+![DevOps and Tools](https://skillicons.dev/icons?i=docker,linux,apache,git,github)
 
 - Docker
 - Linux
@@ -70,9 +58,7 @@ I'm interested in backend architecture, database engineering, system reliability
 
 ### Additional Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,jquery,bootstrap,html,css,python,java](https://skillicons.dev/icons?i=javascript,jquery,bootstrap,html,css,python,java)" alt="Additional Technologies" />
-\</p>
+![Additional Technologies](https://skillicons.dev/icons?i=javascript,jquery,bootstrap,html,css,python,java)
 
 - JavaScript, jQuery, Bootstrap
 - HTML5, CSS3
@@ -115,4 +101,6 @@ I'm interested in backend architecture, database engineering, system reliability
 
 ---
 
-\<p align="center">   \<i>Always learning, always building.\</i> \</p>
+<p align="center">
+  <i>Always learning, always building.</i>
+</p>
